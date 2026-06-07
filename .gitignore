@@ -1,0 +1,56 @@
+# ============================================================
+#  Mentor–Mentee Matching — .gitignore
+# ============================================================
+
+# ---- PRIVACY: never commit real student data --------------
+# Source forms and generated rosters contain names, emails,
+# phone numbers and roll numbers. Keep them OUT of git.
+*.xlsx
+*.xls
+*.csv
+output/
+data/
+PG*'*/
+*Responses*
+*Batch Details*
+
+# ---- Python ------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# ---- Node (docx generator) --------------------------------
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# ---- Embedding model cache --------------------------------
+.cache/
+*.pt
+*.bin
+hf_cache/
+
+# ---- OS / editor ------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# ---- Claude / local agent session -------------------------
+.claude/
+
+# ============================================================
+# If you WANT to ship a sample output (no real PII), force-add it:
+#   git add -f output/sample_assignments.csv
+# ============================================================
